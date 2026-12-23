@@ -1,6 +1,6 @@
 cask "studynexus" do
   version "0.1.0"
-  sha256 "PASTE_LOWERCASE_SHA256_HERE"
+  sha256 "eca2759a4a9dc51fb14ff8381b37e508255953f1d7c03b3b737316cbceb5847a"
 
   url "https://github.com/jubayerprantor/StudyNexus/releases/download/v#{version}/StudyNexus_#{version}_universal.dmg"
   name "StudyNexus"
